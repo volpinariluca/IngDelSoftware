@@ -13,13 +13,11 @@ public class Main {
         audio.accendi();
         luci.impostaIntensita(50);
 
-
-
         // Fine della lezione
         proiettore.spegni();
         audio.spegni();
         luci.impostaIntensita(100);
-        * */
+        */
 
         gest.avviaLezione();
         gest.terminaLezione();

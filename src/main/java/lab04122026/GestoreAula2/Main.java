@@ -12,20 +12,6 @@ public class Main {
 
         GestoreAula gest = new GestoreAula(audio,luci,proiettore, strategia);
 
-        /*
-        // Inizio della lezione
-        proiettore.accendi();
-        audio.accendi();
-        luci.impostaIntensita(50);
-
-
-
-        // Fine della lezione
-        proiettore.spegni();
-        audio.spegni();
-        luci.impostaIntensita(100);
-        * */
-
         gest.avviaLezione();
         gest.terminaLezione();
 

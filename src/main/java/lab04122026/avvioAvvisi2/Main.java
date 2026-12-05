@@ -5,6 +5,8 @@ public class Main {
         ServizioEmail servizioEmail = new ServizioEmail();
         ServizioSMS servizioSMS = new ServizioSMS();
 
+        StrategyServizio strategy = new ServizioEmail();
+
         servizioSMS.creaCanale();
         servizioEmail.creaCanale();
 
