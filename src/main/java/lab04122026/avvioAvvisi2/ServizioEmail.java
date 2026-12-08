@@ -5,5 +5,4 @@ public class ServizioEmail extends ServizioAvvisi {
     protected Canale creaCanale() {
         return new Email();
     }
-
 }

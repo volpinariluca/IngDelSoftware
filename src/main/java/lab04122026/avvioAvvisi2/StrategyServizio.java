@@ -1,5 +1,6 @@
 package lab04122026.avvioAvvisi2;
 
-public interface StrategyServizio {
-    Canale creaCanale();
-}
+// Sostituita da StrategiaMessaggio: la Strategy doveva elaborare il testo, non creare il canale.
+// public interface StrategyServizio {
+//     Canale creaCanale();
+// }
